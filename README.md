@@ -1,7 +1,7 @@
 # Ex-5-RECOGNITION-OF-THE-GRAMMAR-anb-where-n-10-USING-YACC
 RECOGNITION OF THE GRAMMAR(anb where n>=10) USING YACC
-# Date: 28/11/2026
-# Reg No: 212225040338
+# Date:28/11/2026
+# Reg: 212225040338
 # Aim:
 To write a YACC program to recognize the grammar anb where n>=10.
 # ALGORITHM
@@ -14,8 +14,7 @@ To write a YACC program to recognize the grammar anb where n>=10.
 7.	Compile these with the C compiler as gcc lex.yy.c y.tab.c
 8.	Enter a string as input and it is identified as valid or invalid.
 # PROGRAM:
-L File
-``` c
+```
 %{
 #include "y.tab.h"
 %}
@@ -31,10 +30,7 @@ int yywrap() {
     return 1;
 }
 ```
-
-Y File
-``` c
-%{
+```%{
 #include <stdio.h>
 #include <stdlib.h>
 int count = 0;  // to count number of a's
@@ -69,10 +65,8 @@ void yyerror(const char *msg) {
     printf("Syntax error: %s\n", msg);
 }
 ```
-
 # OUTPUT
-<img width="672" height="734" alt="image" src="https://github.com/user-attachments/assets/cacf6938-ae46-403b-aad4-08633e8797cf" />
-
+<img width="1643" height="957" alt="image" src="https://github.com/user-attachments/assets/806da3ba-1565-496f-a5f4-9fe9c53115fd" />
 
 # RESULT
 The YACC program to recognize the grammar anb where n>=10 is executed successfully and the output is verified.
